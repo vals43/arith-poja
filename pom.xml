@@ -11,7 +11,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com</groupId>
+    <groupId>com.arithpoja</groupId>
     <artifactId>arith-poja</artifactId>
     <version>1.0.0</version>
     <name>arith-poja</name>
