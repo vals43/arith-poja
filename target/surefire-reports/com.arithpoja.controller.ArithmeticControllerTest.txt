@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.arithpoja.controller.ArithmeticControllerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.177 s -- in com.arithpoja.controller.ArithmeticControllerTest
